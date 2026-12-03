@@ -51,3 +51,7 @@ android/key.properties
 *.p12
 *.mobileprovision
 
+# Built release binaries (distribute via GitHub Releases, not Git)
+*.apk
+*.aab
+
